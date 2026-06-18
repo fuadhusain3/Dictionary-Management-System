@@ -1,10 +1,10 @@
 # Dictionary Management System
 
-A console-based Dictionary Management System developed in C++ using data structures to efficiently store, organize, and manage words along with their meanings. The application provides essential dictionary operations through a simple and user-friendly interface.
+A console-based Dictionary Management System developed in C++ using Data Structures to efficiently store, organize, and manage words along with their meanings. The application provides essential dictionary operations through a simple and user-friendly interface.
 
 ## Overview
 
-The Dictionary Management System is designed to demonstrate the practical use of data structures for managing vocabulary records. Users can maintain a custom dictionary by adding new words, updating existing entries, deleting obsolete records, searching for specific words, and viewing all stored entries.
+The Dictionary Management System is designed to demonstrate the practical use of Data Structures for managing vocabulary records. Users can maintain a custom dictionary by adding new words, updating existing entries, deleting obsolete records, searching for specific words, and viewing all stored entries.
 
 The project focuses on efficient data organization and retrieval while providing hands-on experience with core data structure operations.
 
